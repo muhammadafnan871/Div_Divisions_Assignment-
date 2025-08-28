@@ -1,0 +1,334 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    box-sizing: border-box;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* Example no.1 */
+.container1 {
+    width: 330px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px auto;
+    background-color: rgb(207, 14, 175);
+    font-size: 23px;
+}
+
+/* Example no.2 */
+.container2 {
+    width: 280px;
+    height: 200px;
+    margin: 60px auto;
+    background-color: rgb(207, 14, 175);
+}
+
+.common1 {
+    width: 280px;
+    height: 100px;
+    padding-top: 30px;
+}
+
+.home {
+    background-color: rgb(10, 183, 226);
+}
+
+.about {
+    background-color: rgb(9, 206, 75);
+}
+
+/* Example no.3 */
+.container3 {
+    display: flex;
+}
+
+.common2 {
+    width: 140px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Example no.4 */
+.container4 {
+    width: 280px;
+    height: 200px;
+    margin: 60px auto 140px auto;
+    background-color: red;
+}
+
+.common4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.child {
+    flex-basis: 50%;
+    height: 140px;
+    padding-top: 60px;
+}
+
+/* Example no.5 */
+.container5 {
+    width: 400px;
+    height: 190px;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px auto;
+}
+
+.common5 {
+    flex-basis: 50%;
+    height: 190px;
+    padding-top: 80px;
+}
+
+/* Example no.6 */
+.container6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px auto;
+    background-color: brown;
+    width: 400px;
+    height: 200px;
+}
+
+.common6 {
+    margin: 60px auto;
+    background-color: brown;
+    width: 400px;
+    height: 200px;
+    flex-basis: 50%;
+    height: 200px;
+}
+
+.center {
+    padding-top: 80px;
+}
+
+.fullWidth {
+    width: 100%;
+    height: 100px;
+    padding-top: 40px;
+
+}
+
+/* Example no.7 */
+.container7 {
+    width: 400px;
+    height: 400px;
+    background: green;
+    margin: 60px auto;
+
+}
+
+.containerBox1,
+.containerBox2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.displayFlex {
+    display: flex;
+}
+
+.common7 {
+
+    background-color: brown;
+    width: 400px;
+    height: 200px;
+    flex-basis: 50%;
+    height: 200px;
+}
+
+.child1 {
+    background-color: rgb(231, 128, 11);
+}
+
+.child2 {
+    background-color: rgb(27, 26, 1);
+}
+
+.child3 {
+    background-color: grey;
+}
+
+.child4 {
+    background-color: aquamarine;
+}
+
+.child5 {
+    background-color: darkkhaki;
+}
+
+.child6 {
+    background-color: rgb(252, 6, 6);
+}
+
+.child7 {
+    background-color: rgb(20, 112, 81);
+}
+
+.child8 {
+    background-color: chartreuse;
+}
+
+.child9 {
+    background-color: rgb(81, 163, 136);
+}
+
+.child10 {
+    background-color: rgb(255, 230, 0);
+}
+
+/* Example no.8 */
+.container8,
+.container9,
+.container10,
+.container11,
+.container12,
+.container13 {
+    width: 400px;
+    height: 390px;
+    background: #000;
+    margin: 60px auto;
+}
+
+.common8 {
+
+    width: 400px;
+    height: 100px;
+    flex-basis: 50%;
+    height: 200px;
+}
+
+.fullWidth8 {
+    width: 100%;
+    height: 100px;
+    padding-top: 40px;
+}
+
+.center8 {
+    padding-top: 90px;
+}
+
+.box8 {
+    height: 65px;
+    padding-top: 20px;
+
+}
+
+/* Example no.9 css property are same so we use container8 css properties */
+
+.boxSize9 {
+    height: 330px !important;
+}
+
+/* Example no.10 We also use container8 css property to make container no.10 */
+/* Example no.11 css */
+.container11widthExpand {
+    width: 500px;
+    height: 240px;
+}
+
+.container11fullwidth {
+    width: 100%;
+    height: 60px;
+    padding-top: 20px;
+}
+
+.container11fixWidth {
+    flex-basis: 25%;
+    height: 60px;
+    padding: 20px;
+}
+
+.container11increaseWidth {
+    flex-basis: 35%;
+}
+
+/* Example no.12 */
+.container12widthExpand {
+    width: 845px;
+    height: 376px;
+}
+
+.box12 {
+    flex-basis: 50%;
+}
+
+.common12 {
+    flex-basis: 35%;
+    height: 60px;
+    padding: 20px 10px;
+}
+
+.container12fixWidth {
+    flex-basis: 25%;
+    height: 60px;
+    padding: 20px 0px;
+}
+
+.common12halfWidth {
+    flex-basis: 50%;
+    height: 60px;
+    padding: 20px 0px;
+}
+
+.paddingUpDown {
+    padding: 10px 0;
+}
+
+.heigth12 {
+    height: 75px;
+    padding-top: 25px;
+}
+
+.heigth13 {
+    height: 132px;
+    padding-top: 55px;
+}
+
+.heigth14 {
+    height: 170px;
+    padding-top: 60px;
+}
+
+/* Example no.13 */
+.container13widthExpand {
+    width: 700px;
+    height: 300px;
+}
+
+.containerBox13width {
+    flex-basis: 25%;
+    padding: 10px;
+    height: 50px;
+}
+
+.flexbasis {
+    flex-basis: 34%;
+}
+
+.box13heigth {
+    height: 50px;
+    padding: 10px;
+}
+
+.childWidth13box {
+    height: 75px;
+    padding: 22px;
+} 
